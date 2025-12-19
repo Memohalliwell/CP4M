@@ -22,7 +22,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <jacksonVersion>2.15.2</jacksonVersion>
         <junit5Version>5.10.0</junit5Version>
-        <log4j2Version>2.23.1</log4j2Version>
+        <log4j2Version>2.25.3</log4j2Version>
         <systemStubsVersion>2.1.1</systemStubsVersion>
         <custom.jarName>${project.artifactId}-${project.version}</custom.jarName>
     </properties>
